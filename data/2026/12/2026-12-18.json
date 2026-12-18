@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-18",
+  "routes": 16,
+  "shipments": 14133.55,
+  "freight": 1553100.95,
+  "orders": 15650,
+  "directLoss": 13,
+  "indirectLoss": 12,
+  "timelinessRate": 83.62
+}
